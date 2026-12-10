@@ -1,0 +1,14 @@
+{
+  "name": "mediqueue",
+  "version": "1.0.0", 
+  "description": "MediQueue - hospital appointment and queue management system (Node.js + SQLite, zero dependencies)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node test/smoke.js",
+    "reset-db": "node -e \"require('fs').rmSync(process.env.DB_PATH||'data',{recursive:true,force:true});console.log('database removed')\""
+  },
+  "engines": { "node": ">=22.13.0" },
+  "license": "MIT"
+}
